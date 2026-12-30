@@ -1,13 +1,13 @@
-[![We build software. And the systems behind it.](https://raw.githubusercontent.com/workinn-things/.github/main/profile/banner.png)](https://workinn.dev)
+![We build software. And the systems behind it.](https://raw.githubusercontent.com/workinn-things/.github/main/profile/banner.png?v=2)
 
-Workinn Things is a software company in Stockholm founded by [Daniel Workinn](https://github.com/workinn). We build our own products and take on selected projects, from integrating market data to running applications in production.
+Founded by [Daniel Workinn](https://github.com/workinn), we build our own products and take on selected projects in data integration and infrastructure.
 
 ### Selected work
 
-**[Hyphor](https://app.hyphor.ai/)** runs AI agents in isolated environments. Teams can review changes, approve the next step and track costs per run. [Runner releases](https://github.com/workinn-things/hyphor-releases/releases)
+**[Hyphor](https://app.hyphor.ai/)** lets teams run AI agents in isolation, review changes and track costs per run.
 
-**[Skatto](https://skatto.se/)** is a free Swedish tax calculator for sole traders, employees and crypto investors. It uses official tax tables and covers all 290 municipalities.
+**[Skatto](https://skatto.se/)** helps people estimate Swedish taxes and compare rates across all 290 municipalities.
 
-**[Liebling & Älskling](https://lieblingandalskling.com/)** pairs hand-drawn illustrations with custom wedding websites, animated invitations and online RSVPs.
+**[Liebling & Älskling](https://lieblingandalskling.com/)** turns hand-drawn illustrations into animated wedding invitations.
 
-[Explore our work](https://workinn.dev/#work) · [Get in touch](mailto:contact@workinn.dev)
+[Hyphor runner releases](https://github.com/workinn-things/hyphor-releases/releases) · [Discuss a project](https://workinn.dev/#contact)
