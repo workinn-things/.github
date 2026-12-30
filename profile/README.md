@@ -1,4 +1,4 @@
-![We build software. And the systems behind it.](https://raw.githubusercontent.com/workinn-things/.github/main/profile/banner.png?v=2)
+![We build software. And the systems behind it.](./workinn-things.png)
 
 Founded by [Daniel Workinn](https://github.com/workinn), we build our own products and take on selected projects in data integration and infrastructure.
 
